@@ -1,1 +1,1 @@
-&copyright; 2025 Klab
+&copy; 2025 Klab
